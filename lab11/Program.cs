@@ -1,4 +1,24 @@
-﻿class MilitaryCommander
+﻿Console.Write("Введите фио полководца:");
+string fio = Console.ReadLine()!;
+Console.Write("Введите число битв:");
+int cb = int.Parse(Console.ReadLine()!);
+Console.Write("Введите число побед:");
+int cv = int.Parse(Console.ReadLine()!);
+MilitaryCommander militaryCommander=new MilitaryCommander(fio,cb, cv);
+Console.WriteLine(militaryCommander);
+
+Console.Write("Введите фио полководца:");
+fio = Console.ReadLine()!;
+Console.Write("Введите число битв:");
+cb = int.Parse(Console.ReadLine()!);
+Console.Write("Введите число побед:");
+cv = int.Parse(Console.ReadLine()!);
+Console.Write("Введите число побед с меньшими силами:");
+int cvl = int.Parse(Console.ReadLine()!);
+SuperMillitary superMillitary = new SuperMillitary(fio, cb, cv,cvl);
+Console.WriteLine(superMillitary);
+
+class MilitaryCommander
 {
     public string? FIO {get; set;}
     private int numberOfBattles;
