@@ -48,13 +48,13 @@ class MilitaryCommander
     }
     protected virtual double Effect()
     {
-        return (NumberOfVictories * NumberOfVictories) / NumberOfBattles;
+        return (double)(NumberOfVictories * NumberOfVictories) / NumberOfBattles;
     }
 
     public override string? ToString()
     {
         return $"Фамилия:{FIO}, количество битв:{NumberOfBattles}," +
-            $" количество побед: {NumberOfVictories}, эффективность {Effect}";
+            $" количество побед: {NumberOfVictories}, эффективность {Effect():F2}";
     }
 }
 
@@ -79,11 +79,11 @@ class SuperMillitary : MilitaryCommander
     public override string? ToString()
     {
         return $"Фамилия:{FIO}, количество битв:{NumberOfBattles}," +
-            $" количество побед: {NumberOfVictories}, эффективность {Effect}";
+            $" количество побед: {NumberOfVictories}, эффективность {Effect():F2}";
     }
 
     protected override double Effect()
     {
-        return (NumberOfVictoriesLess*NumberOfVictoriesLess)/NumberOfVictories +base.Effect();
+        return (double)(NumberOfVictoriesLess*NumberOfVictoriesLess)/NumberOfVictories +base.Effect();
     }
 }
